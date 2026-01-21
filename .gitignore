@@ -1,0 +1,9 @@
+# Exclude file and file (1) files
+file.pdf
+file (1).pdf
+
+# Common ignores
+.DS_Store
+*.swp
+*.swo
+*~
