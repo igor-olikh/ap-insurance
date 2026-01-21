@@ -2,6 +2,11 @@
 file.pdf
 file (1).pdf
 
+# Private documents (keep local only, not in public repo)
+tasks.md
+translated_documents.md
+translated_documents_ru.md
+
 # Common ignores
 .DS_Store
 *.swp
